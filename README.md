@@ -88,7 +88,6 @@ Clinic & Pharmacy Management System/
 │       └── medical_history.py
 │
 └── data/
-    ├── seed_data.py         # Auto-populates sample data on first run
     └── clinic_pharmacy.db   # SQLite database (auto-created, git-ignored)
 ```
 
