@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏥 Clinic & Pharmacy Management System
+#  Clinic & Pharmacy Management System
 
 A full-featured **desktop application** for managing a clinic and pharmacy — built with pure Python, SQLite, and a modern Tkinter GUI.
 
@@ -55,7 +55,7 @@ It covers **patients, doctors, medicines, and medical records** — all with per
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 Clinic & Pharmacy Management System/
@@ -107,7 +107,7 @@ Clinic & Pharmacy Management System/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 **1. Clone the repository**
 ```bash
@@ -122,11 +122,11 @@ python main.py
 
 That's it. The database and sample data are created automatically on first launch.
 
-> ✅ No `pip install` needed — Python 3.8+ is all you need.
+>  No `pip install` needed — Python 3.8+ is all you need.
 
 ---
 
-## 🧩 Project Credits
+##  Project Credits
 
 | Part | Details |
 |---|---|
@@ -135,7 +135,7 @@ That's it. The database and sample data are created automatically on first launc
 
 ---
 
-## 🎯 OOP Highlights
+##  OOP Highlights
 
 - **Abstract base classes** — `Person` and `Medicine` define shared interfaces
 - **Inheritance** — `Doctor` / `Patient` from `Person` · `SolidMedicine` / `LiquidMedicine` from `Medicine`
